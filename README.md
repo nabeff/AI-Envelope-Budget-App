@@ -4,11 +4,15 @@ A budgeting app for people whose income does not arrive on the first of the mont
 
 Most budgeting apps assume a salary: a fixed amount on a fixed day, divided into categories. Freelancers and founders do not live like that. Money lands when an invoice clears, tax is owed later in one lump, and a good month has to carry a bad one. Mazaj starts from that life instead.
 
+![The dashboard with the island open and the assistant answering](docs/screenshots/island.jpg)
+
 ## How it works
 
 You say what you usually earn and list the bills that leave every month. What is left is split into envelopes by share rather than by fixed amount, so the envelopes grow and shrink with whatever actually arrived.
 
 When you overspend one envelope, the app tells you which other envelope to take from, in a fixed order that never touches the tax reserve or money you owe. Tax is set aside before it is due, savings goals move their dates as you fund them, and debt is paid down on a visible schedule.
+
+![The rebalance screen: which envelope gives first, in a fixed order](docs/screenshots/rebalance.jpg)
 
 ## The island
 
