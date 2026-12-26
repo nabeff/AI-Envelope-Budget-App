@@ -2,8 +2,6 @@
 
 A budgeting app for people whose income does not arrive on the first of the month.
 
-**[Open the live app](https://effina.vercel.app)**
-
 Most budgeting apps assume a salary: a fixed amount on a fixed day, divided into categories. Freelancers and founders do not live like that. Money lands when an invoice clears, tax is owed later in one lump, and a good month has to carry a bad one. Mazaj starts from that life instead.
 
 ## How it works
